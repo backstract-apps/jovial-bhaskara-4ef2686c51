@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: jovial-bhaskara-4ef2686c51-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: jovial-bhaskara-4ef2686c51
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
